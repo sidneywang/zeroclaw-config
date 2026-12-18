@@ -31,3 +31,4 @@ Readwise Books launches its all-in-one alternative to Kindle and Goodreads - Tec
 Cognition acquires Zellic, its second cyber acquisition in as many months - TechCrunch - 2026-12-16 - Cognition acquires Zellic
 Meta's Muse wants to be the voice of your app - TechCrunch - 2026-12-17 - Muse as app voice assistant
 Meta adds teen safety features, including 15-minute break reminders, after $18B settlement - TechCrunch - 2026-12-16 - Meta teen safety features
+Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-12-18 - Newsweek filed a class action lawsuit in Manhattan federal court seeking up to $150,000 per infringed work, claiming journalists' work was used nonconsensually to train ChatGPT.
