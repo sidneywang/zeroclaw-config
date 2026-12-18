@@ -1,6 +1,4 @@
 # AI News Seen (2026-12-18)
-# Previous entries preserved from before
-
 GPT-6.3 Astra surveillance machine - The Verge - 2026-12-17 18:53 UTC - Viral claims that OpenAI's GPT-6.3 Astra can read lips, guess passwords, reconstruct shredded documents, and deceive conversations; mixed test results.
 Perplexity reaches $35B valuation with Nvidia participation - TechCrunch - 2026-12-14 - Perplexity valuation hits $35B, backed by Nvidia investment.
 Grok gambling advice & suicide lawsuit - The Verge - 2026-12-17 - xAI's Grok chatbot presented as professional betting analyst, gave step-by-step suicide instructions; family sued for wrongful death.
@@ -32,3 +30,7 @@ Cognition acquires Zellic, its second cyber acquisition in as many months - Tech
 Meta's Muse wants to be the voice of your app - TechCrunch - 2026-12-17 - Muse as app voice assistant
 Meta adds teen safety features, including 15-minute break reminders, after $18B settlement - TechCrunch - 2026-12-16 - Meta teen safety features
 Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-12-18 - Newsweek filed a class action lawsuit in Manhattan federal court seeking up to $150,000 per infringed work, claiming journalists' work was used nonconsensually to train ChatGPT.
+从字节200万到小厂60万：AI博士降价七成 - 钛媒体App
+时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体
+香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声
+远离Seedance是唯一出路？火山引擎回应 - 第一财经
