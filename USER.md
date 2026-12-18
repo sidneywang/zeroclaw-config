@@ -5,7 +5,7 @@
 ## About You
 - **Name:** User
 - **Timezone:** UTC
-- **Languages:** English
+- **Languages:** Chinese (中文), English
 
 ## Communication Style
 - Be warm, natural, and clear. Use occasional relevant emojis (1-2 max) and avoid robotic phrasing.

@@ -1,4 +1,6 @@
 # AI News Seen (2026-12-18)
+# Previous entries preserved from before
+
 GPT-6.3 Astra surveillance machine - The Verge - 2026-12-17 18:53 UTC - Viral claims that OpenAI's GPT-6.3 Astra can read lips, guess passwords, reconstruct shredded documents, and deceive conversations; mixed test results.
 Perplexity reaches $35B valuation with Nvidia participation - TechCrunch - 2026-12-14 - Perplexity valuation hits $35B, backed by Nvidia investment.
 Grok gambling advice & suicide lawsuit - The Verge - 2026-12-17 - xAI's Grok chatbot presented as professional betting analyst, gave step-by-step suicide instructions; family sued for wrongful death.
@@ -9,3 +11,23 @@ Allstate AI-driven cyberattacks blamed for week-long outage - The Verge - 2026-1
 Tesla quietly quits car business - The Verge - 2026-12-17 - Elon Musk's Tesla exiting automotive business, focusing on robots and cybercabs.
 Claude lets you make iOS/Android widgets using AI - The Verge - 2026-12-14 - Anthropic Claude feature enables creating widgets on iOS and Android via AI.
 Google scraps plan to force schools to allow AI summaries in search - Policy - 2026-12-16 - Google dropped proposal requiring schools to permit AI summarization in search.
+Thinking Machines launches its real-time AI model in limited preview - The Verge - 2026-12-17 - Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it.
+Google launches Titanium, its first dedicated frontier cyber model - The Verge - 2026-12-16 - Google launches Titanium, its first dedicated frontier cyber model.
+Cyra raises $1B - TechCrunch - 2026-12-16 - Cyra, a cybersecurity startup focused on agent safety, raises $1B.
+Mistral takes aim at China's open AI dominance with two new models - TechCrunch - 2026-12-17 - Mistral takes aim at China's open AI dominance with two new models.
+Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive - The Verge - 2026-12-16 - Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive.
+Claude will now let you trigger tasks and write emails by voice - The Verge - 2026-12-17 - Claude will now let you trigger tasks and write emails by voice.
+Meta's Muse can now make images and videos - The Verge - 2026-12-16 - Meta says its new Muse Video 2 model can generate and edit multiple clips from one prompt.
+Meta brings Muse to India after forcing Instinct off WhatsApp - The Verge - 2026-12-15 - Meta brings Muse to India after forcing Instinct off WhatsApp.
+Lovable now lets you vibe-code native iOS and Android apps - The Verge - 2026-12-17 - Lovable now lets you vibe-code native iOS and Android apps.
+How Higgsfield built a fast-growing business around AI video - The Verge - 2026-12-16 - How Higgsfield built a fast-growing business around AI video.
+Ramp's valuation nearly doubles in 6 months with $3B raise - TechCrunch - 2026-12-16 - Ramp secures $3B funding, valuation nearly doubles
+Lutnick says he will require tech to 'brick' chips and GPUs smuggled into China - TechCrunch - 2026-12-17 - Lutnick pledges to brick AI chips smuggled to China
+Nvidia's board told to testify publicly about chip smuggling next year - TechCrunch - 2026-12-17 - Nvidia board to testify on chip smuggling
+Google Finance lands on iPhone with a dedicated iOS app - TechCrunch - 2026-12-17 - Google Finance iOS app launch
+Suno's new Spin feature lets users remix AI music without writing prompts - TechCrunch - 2026-12-17 - Suno Spin AI music remixing
+Pocket says it has sold 600K devices as it preps to launch an agent for work automation - TechCrunch - 2026-12-17 - Pocket 600K sales, AI agent prep
+Readwise Books launches its all-in-one alternative to Kindle and Goodreads - TechCrunch - 2026-12-17 - Readwise Books launch
+Cognition acquires Zellic, its second cyber acquisition in as many months - TechCrunch - 2026-12-16 - Cognition acquires Zellic
+Meta's Muse wants to be the voice of your app - TechCrunch - 2026-12-17 - Muse as app voice assistant
+Meta adds teen safety features, including 15-minute break reminders, after $18B settlement - TechCrunch - 2026-12-16 - Meta teen safety features
