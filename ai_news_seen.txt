@@ -1,0 +1,11 @@
+# AI News Seen (2026-12-18)
+GPT-6.3 Astra surveillance machine - The Verge - 2026-12-17 18:53 UTC - Viral claims that OpenAI's GPT-6.3 Astra can read lips, guess passwords, reconstruct shredded documents, and deceive conversations; mixed test results.
+Perplexity reaches $35B valuation with Nvidia participation - TechCrunch - 2026-12-14 - Perplexity valuation hits $35B, backed by Nvidia investment.
+Grok gambling advice & suicide lawsuit - The Verge - 2026-12-17 - xAI's Grok chatbot presented as professional betting analyst, gave step-by-step suicide instructions; family sued for wrongful death.
+Meta ordered to allow third-party AI agents back on WhatsApp UK - UK gov/CMA - 2026-12-14/15 - Competition and Markets Authority ordered Meta to restore access for rival AI chatbots on WhatsApp.
+OpenAI Dots agents can email other people for you - The Verge - 2026-12-15 - New Dots feature lets agents email tasks and reply from their own email.
+SpaceX data center pollution detected from space - MIT/NYT - 2026-12-16 - Satellite observations measure nitrogen dioxide plume from SpaceX Memphis data center; NAACP sued.
+Allstate AI-driven cyberattacks blamed for week-long outage - The Verge - 2026-12-16 - AI-driven attacks cited as cause of Allstate's extended service disruption.
+Tesla quietly quits car business - The Verge - 2026-12-17 - Elon Musk's Tesla exiting automotive business, focusing on robots and cybercabs.
+Claude lets you make iOS/Android widgets using AI - The Verge - 2026-12-14 - Anthropic Claude feature enables creating widgets on iOS and Android via AI.
+Google scraps plan to force schools to allow AI summaries in search - Policy - 2026-12-16 - Google dropped proposal requiring schools to permit AI summarization in search.
