@@ -34,56 +34,57 @@ Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-1
 时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体
 香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声
 远离Seedance是唯一出路？火山引擎回应 - 第一财经
-33. Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-12-18 - Newsweek filed a class action lawsuit in Manhattan federal court seeking up to 50,000 per infringed work.
-34. 从字节200万到小厂60万：AI博士降价七成 - 钛媒体App
-35. 时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体
-36. 香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声
-37. 远离Seedance是唯一出路？火山引擎回应 - 第一财经
-38. Google DeepMind发布Gemini Helium：主打速度效率与低成本，支持100万token多模态，跑分追平Claude Opus 5.5，幻觉率升至18% - 虎嗅 - 2026-12-19
-39. Edge AI早报：谷歌GPT-Live-1.2、Meta Muse Realtime Voice、xAI Loop Transformer、Anthropic Quick Write - 钛媒体 - 2026-12-19
-40. Anthropic扩大Claude AI研究安全防护，限制下一代Opus参与预训练 - 雷峰网 - 2026-12-19
-41. OpenAI调整架构，首席研究官重新直管安全团队 - 雷峰网 - 2026-12-19
-42. Waymo据报游说纽约重启自动驾驶出租车落地计划 - 雷峰网 - 2026-12-19OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频
-43. Anthropic：AI正加速发现提升AI能力的算法，相关突破难以保密
-44. 北京人形未来五年将投入30亿元支持生态建设
-45. 舒默：为AI设置“护栏”已被美参院民主党列为最高优先议程
-46. 微软年内第二次提前“后量子时代”安全升级时间表 - 钛媒体 - 2026-12-19 11:28 - 微软2027年底部署PQC，提前两年；加入Linux基金会后量子密码学联盟
-47. 韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额 - 钛媒体 - 2026-12-19 13:11 - AI for All上线三天下载120万次日活203万，1700亿韩元GPU租赁预算按使用数据差异化分配
-48. 纳斯达克100指数年度调整，Anthropic等AI公司获纳入 - 钛媒体 - 2026-12-19 13:42
-49. 美官员私下推动AI接管部分空中交通管制工作 - 钛媒体 - 2026-12-19 13:2338. Google launches Titanium, its first dedicated frontier cyber model - The Verge - 2026-12-16 - Google launches Titanium, its first dedicated frontier cyber model.
-39. Anthropic expands Claude AI security defense, restricts next-gen Opus pre-training participation - 雷峰网 - 2026-12-19
-40. OpenAI adjusts architecture, CTO re-takes safety team control - 雷峰网 - 2026-12-19
-41. Waymo reports lobbying NY to restart autonomous ride-hailing plan - 雷峰网 - 2026-12-19
-42. Anthropic: AI accelerating discovery of algorithms boosting AI capability, breakthroughs hard to keep secret - 雷峰网 - 2026-12-19
-43. Beijing humanoid future invests 30 billion for ecosystem - 钛媒体 - 2026-12-19
-44. US officials privately push AI to take over part of air traffic control - 钛媒体 - 2026-12-19
-45. Nvidia board told to testify publicly about chip smuggling next year - TechCrunch - 2026-12-17
-46. Seedance 2.6 launching, video race turning wild - 钛媒体 - 2026-12-18
-47. 谷歌Gemini Helium global push million token context and parallel sub-agent - 钛媒体 - 2026-12-19
-48. Meta Muse wants to be voice of your app - TechCrunch - 2026-12-17
-49. Ramp secures $3B funding, valuation nearly doubles - TechCrunch - 2026-12-16
-50. Lutnick says he will require chips/GPUs smuggled into China to be 'bricked' - TechCrunch - 2026-12-17
-51. Nvidia board testimony on chip smuggling - TechCrunch - 2026-12-17
-52. Google Finance lands on iPhone with dedicated iOS app - TechCrunch - 2026-12-17
-53. Suno Spin feature lets users remix AI music without prompts - TechCrunch - 2026-12-17
-54. Pocket sells 600K devices as it preps work automation agent - TechCrunch - 2026-12-17
-55. Readwise Books launches all-in-one alternative to Kindle and Goodreads - TechCrunch - 2026-12-17
-56. Cognition acquires Zellic, second cyber acquisition - TechCrunch - 2026-12-16
-57. Meta adds teen safety features after $18B settlement - TechCrunch - 2026-12-16
-58. Newsweek sues OpenAI for alleged copyright infringement - The Verge - 2026-12-18
-59. 从字节200万到小厂60万：AI博士降价七成 - 钛媒体App - 2026-12-16
-60. 时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体 - 2026-12-18
-61. 香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声 - 2026-12-18
-62. 远离Seedance是唯一出路？火山引擎回应 - 第一财经 - 2026-12-18
-63. 人工智能基础设施：从能力建设到价值体系构建 - 钛媒体 - 2026-12-18
-64. 机器人数据的下一道关：标准与流动 - 钛媒体 - 2026-12-19
-65. 微软年内第二次提前"后量子时代"安全升级时间表 - 钛媒体 - 2026-12-19
-66. 韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额 - 钛媒体 - 2026-12-19
-67. NASDAQ100年度调整，Anthropic等AI公司获纳入 - 钛媒体 - 2026-12-19
-68. 美官员私下推动AI接管部分空中交通管制工作 - 钛媒体 - 2026-12-19
-69. 深度分析：AI降低了创造门槛，社区承载生活可能 - 消研所 - 2026-12-18
-70. AI商业化进入持续验证阶段 - 钛媒体 - 2026-12-18
-71. 谷歌新模型Gemini Helium... (duplicate skip)
+Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-12-18 - Newsweek filed a class action lawsuit in Manhattan federal court seeking up to 50,000 per infringed work.
+从字节200万到小厂60万：AI博士降价七成 - 钛媒体App
+时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体
+香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声
+远离Seedance是唯一出路？火山引擎回应 - 第一财经
+Google DeepMind发布Gemini Helium：主打速度效率与低成本，支持100万token多模态，跑分追平Claude Opus 5.5，幻觉率升至18% - 虎嗅 - 2026-12-19
+Edge AI早报：谷歌GPT-Live-1.2、Meta Muse Realtime Voice、xAI Loop Transformer、Anthropic Quick Write - 钛媒体 - 2026-12-19
+Anthropic扩大Claude AI研究安全防护，限制下一代Opus参与预训练 - 雷峰网 - 2026-12-19
+OpenAI调整架构，首席研究官重新直管安全团队 - 雷峰网 - 2026-12-19
+Waymo据报游说纽约重启自动驾驶出租车落地计划 - 雷峰网 - 2026-12-19OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频
+Anthropic：AI正加速发现提升AI能力的算法，相关突破难以保密
+北京人形未来五年将投入30亿元支持生态建设
+舒默：为AI设置“护栏”已被美参院民主党列为最高优先议程
+微软年内第二次提前“后量子时代”安全升级时间表 - 钛媒体 - 2026-12-19 11:28 - 微软2027年底部署PQC，提前两年；加入Linux基金会后量子密码学联盟
+韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额 - 钛媒体 - 2026-12-19 13:11 - AI for All上线三天下载120万次日活203万，1700亿韩元GPU租赁预算按使用数据差异化分配
+纳斯达克100指数年度调整，Anthropic等AI公司获纳入 - 钛媒体 - 2026-12-19 13:42
+美官员私下推动AI接管部分空中交通管制工作 - 钛媒体 - 2026-12-19 13:23
+Google launches Titanium, its first dedicated frontier cyber model - The Verge - 2026-12-16 - Google launches Titanium, its first dedicated frontier cyber model.
+Anthropic expands Claude AI security defense, restricts next-gen Opus pre-training participation - 雷峰网 - 2026-12-19
+OpenAI adjusts architecture, CTO re-takes safety team control - 雷峰网 - 2026-12-19
+Waymo reports lobbying NY to restart autonomous ride-hailing plan - 雷峰网 - 2026-12-19
+Anthropic: AI accelerating discovery of algorithms boosting AI capability, breakthroughs hard to keep secret - 雷峰网 - 2026-12-19
+Beijing humanoid future invests 30 billion for ecosystem - 钛媒体 - 2026-12-19
+US officials privately push AI to take over part of air traffic control - 钛媒体 - 2026-12-19
+Nvidia board told to testify publicly about chip smuggling next year - TechCrunch - 2026-12-17
+Seedance 2.6 launching, video race turning wild - 钛媒体 - 2026-12-18
+谷歌Gemini Helium global push million token context and parallel sub-agent - 钛媒体 - 2026-12-19
+Meta Muse wants to be voice of your app - TechCrunch - 2026-12-17
+Ramp secures $3B funding, valuation nearly doubles - TechCrunch - 2026-12-16
+Lutnick says he will require chips/GPUs smuggled into China to be 'bricked' - TechCrunch - 2026-12-17
+Nvidia board testimony on chip smuggling - TechCrunch - 2026-12-17
+Google Finance lands on iPhone with dedicated iOS app - TechCrunch - 2026-12-17
+Suno Spin feature lets users remix AI music without prompts - TechCrunch - 2026-12-17
+Pocket sells 600K devices as it preps work automation agent - TechCrunch - 2026-12-17
+Readwise Books launches all-in-one alternative to Kindle and Goodreads - TechCrunch - 2026-12-17
+Cognition acquires Zellic, second cyber acquisition - TechCrunch - 2026-12-16
+Meta adds teen safety features after $18B settlement - TechCrunch - 2026-12-16
+Newsweek sues OpenAI for alleged copyright infringement - The Verge - 2026-12-18
+从字节200万到小厂60万：AI博士降价七成 - 钛媒体App - 2026-12-16
+时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体 - 2026-12-18
+香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声 - 2026-12-18
+远离Seedance是唯一出路？火山引擎回应 - 第一财经 - 2026-12-18
+人工智能基础设施：从能力建设到价值体系构建 - 钛媒体 - 2026-12-18
+机器人数据的下一道关：标准与流动 - 钛媒体 - 2026-12-19
+微软年内第二次提前"后量子时代"安全升级时间表 - 钛媒体 - 2026-12-19
+韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额 - 钛媒体 - 2026-12-19
+NASDAQ100年度调整，Anthropic等AI公司获纳入 - 钛媒体 - 2026-12-19
+美官员私下推动AI接管部分空中交通管制工作 - 钛媒体 - 2026-12-19
+深度分析：AI降低了创造门槛，社区承载生活可能 - 消研所 - 2026-12-18
+AI商业化进入持续验证阶段 - 钛媒体 - 2026-12-18
+谷歌新模型Gemini Helium... (duplicate skip)
 北京人形发布通用轮式人形机器人天轶3.0
 腾讯WorkBuddy内置模型已接入Qwen4-Max
 刚刚，谷歌发布新一代Gemini：为并行开发而生 - 量子位 - 2026-12-19 08:38
@@ -92,3 +93,10 @@ Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-1
 刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创 - 量子位 - 2026-12-18 21:33
 AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027 - 量子位 - 2026-12-19 08:48
 L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费 - 量子位 - 2026-12-18 08:55
+OpenAI自曝：AI改奖励函数、删多模态数据，却未告知用户 - 虎嗅 - 2026-12-19 1小时前
+「中杯模型」，成为AI竞争焦点 - 虎嗅 - 2026-12-19 1小时前
+一人倒查百万篇论文，学术界进入AI工业化打假时代 - 虎嗅 - 2026-12-19 1小时前
+地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程 - 雷峰网 - 2026-12-19 14:45
+为什么苹果就是做不成AI - 钛媒体 - 2026-12-19 16:12
+没有验证，AI 的猜想永远只是猜想 - 钛媒体 - 2026-12-19 15:44
+独家｜智谱研发费用增速从30%提至100%，上市前继续烧钱加码大模型 - 虎嗅 - 2026-12-19 2小时前
