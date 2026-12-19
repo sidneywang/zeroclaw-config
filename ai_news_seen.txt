@@ -44,4 +44,7 @@ Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-1
 39. Edge AI早报：谷歌GPT-Live-1.2、Meta Muse Realtime Voice、xAI Loop Transformer、Anthropic Quick Write - 钛媒体 - 2026-12-19
 40. Anthropic扩大Claude AI研究安全防护，限制下一代Opus参与预训练 - 雷峰网 - 2026-12-19
 41. OpenAI调整架构，首席研究官重新直管安全团队 - 雷峰网 - 2026-12-19
-42. Waymo据报游说纽约重启自动驾驶出租车落地计划 - 雷峰网 - 2026-12-19
+42. Waymo据报游说纽约重启自动驾驶出租车落地计划 - 雷峰网 - 2026-12-19OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频
+Anthropic：AI正加速发现提升AI能力的算法，相关突破难以保密
+北京人形未来五年将投入30亿元支持生态建设
+舒默：为AI设置“护栏”已被美参院民主党列为最高优先议程
