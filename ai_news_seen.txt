@@ -85,3 +85,6 @@ Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-1
 69. 深度分析：AI降低了创造门槛，社区承载生活可能 - 消研所 - 2026-12-18
 70. AI商业化进入持续验证阶段 - 钛媒体 - 2026-12-18
 71. 谷歌新模型Gemini Helium... (duplicate skip)
+
+北京人形发布通用轮式人形机器人天轶3.0
+腾讯WorkBuddy内置模型已接入Qwen4-Max
