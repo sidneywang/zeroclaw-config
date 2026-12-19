@@ -40,3 +40,8 @@ Newsweek is suing OpenAI for alleged copyright infringement - The Verge - 2026-1
 35. 时空智能带火了卫星互联网但安全仍是挑战丛ToB产业观察 - 钛媒体
 36. 香港DSE考生不得佩戴智能眼镜（含AI/AR功能）进入考场 - 大湾区之声
 37. 远离Seedance是唯一出路？火山引擎回应 - 第一财经
+38. Google DeepMind发布Gemini Helium：主打速度效率与低成本，支持100万token多模态，跑分追平Claude Opus 5.5，幻觉率升至18% - 虎嗅 - 2026-12-19
+39. Edge AI早报：谷歌GPT-Live-1.2、Meta Muse Realtime Voice、xAI Loop Transformer、Anthropic Quick Write - 钛媒体 - 2026-12-19
+40. Anthropic扩大Claude AI研究安全防护，限制下一代Opus参与预训练 - 雷峰网 - 2026-12-19
+41. OpenAI调整架构，首席研究官重新直管安全团队 - 雷峰网 - 2026-12-19
+42. Waymo据报游说纽约重启自动驾驶出租车落地计划 - 雷峰网 - 2026-12-19
