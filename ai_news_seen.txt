@@ -1,3 +1,4 @@
+# AI News Seen Records
 1: GPT-6.3 Astra 打通原生音视频 24h持续思考
 2: Gemini Helium 氦发布 高频并行任务专用 100万Token窗口
 3: ChatGPT 视频通话升级 全双工视频通话
@@ -25,3 +26,23 @@
 25: OpenAI 攻克BSD猜想 千禧年难题快被AI包圆了
 26: 多模态大模型 AI4S 新实践 紫东太初分享
 27: 赛力斯 Brio 四足机器人 自主智能助手
+程序员连代码都不用看了？Anthropic开源新语言Rattle - TMT
+【数智周报】  中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview； - TMT
+，谷歌发布新一代Gemini：为并行开发而生 - QbitAI
+，MiniMax发布金融AI「终极考卷」，40位专家联手共创 - QbitAI
+DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片 - QbitAI
+AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价 - TMT
+1年14万亿Token，TCL把AI落地的焦虑搞没了 - TMT
+豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活 - TMT
+“物流有数”上线：国家级物流平台先从“联接”做起 - TMT
+具身公司的城墙会被大模型“冲垮”吗？ - TMT
+没有验证，AI 的猜想永远只是猜想 - TMT
+谷歌新模型，快到让人怀疑它没动脑子 - TMT
+Edge AI Daily 早报（12月19日） - TMT
+绷，GPT-6.3 Astra学会汽修了，听声就能修。。。 - QbitAI
+A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元 - QbitAI
+AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027 - QbitAI
+菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明 - QbitAI
+推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API - QbitAI
+还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理 - QbitAI
+迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径 - QbitAI
