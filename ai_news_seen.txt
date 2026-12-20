@@ -1,18 +1,62 @@
-GPT-6.3 Astra 发布（原生音视频、24h持续思考、成本碾压Fable 5.2）
-Gemini Helium（氦）发布：高频并行任务专用，Flash小弟，100万Token窗口，每百万输出Token 7.50美元，编程成本降低20%~30%，单轮编程速度翻倍
-ChatGPT 视频通话升级：全双工视频通话，可自行改口，开发者视频成本降四成
-Figure Helix 2.5 零样本家务成功率56%（30栋房子三项任务237/420）
-MiniMax 金融AI「终极考卷」，40位专家联手共创
-OpenAI Skydive 被逆向，GitHub 6.3k星
-Gemini 新一代（为并行开发而生）：编程成本暴降30%，Artificial Analysis指数从50→55分，Code Arena WebDev榜单第10，速度最快
-QbitAI 机器人模型一夜跨越：PI祭出π₁，以Qwen打底，大睡理论赢
-AI推动生物工程可编程时代（分子之心 AI蛋白质设计、MoleculeOS、QuantaMind 量子力学计算）
-OpenAI 自研芯片推理性能超过英伟达，GPT参与研发
-A社 CEO 嘉豪：本可血洗AI圈但忍住，少赚数十亿美元
-亚马逊云科技提出“纵深信任”
-DeepSeek V4.1-Flash-1214 发布
-Anthropic Harness 删除80%提示词后 Agent 更聪明
-Google Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权
-OpenAI宣布攻克BSD猜想
-Anthropic开源Rust语言Rattle
-三星测试AI购物智能体
+1: GPT-6.3 Astra 发布（原生音视频、24h持续思考、成本碾压Fable 5.2）
+2: Gemini Helium（氦）发布：高频并行任务专用，Flash小弟，100万Token窗口，每百万输出Token 7.50美元，编程成本降低20%~30%，单轮编程速度翻倍
+3: ChatGPT 视频通话升级：全双工视频通话，可自行改口，开发者视频成本降四成
+4: Figure Helix 2.5 零样本家务成功率56%（30栋房子三项任务237/420）
+5: MiniMax 金融AI「终极考卷」，40位专家联手共创
+6: OpenAI Skydive 被逆向，GitHub 6.3k星
+7: Gemini 新一代（为并行开发而生）：编程成本暴降30%，Artificial Analysis指数从50→55分，Code Arena WebDev榜单第10，速度最快
+8: QbitAI 机器人模型一夜跨越：PI祭出π₁，以Qwen打底，大睡理论赢
+9: AI推动生物工程可编程时代（分子之心 AI蛋白质设计、MoleculeOS、QuantaMind 量子力学计算）
+10: OpenAI 自研芯片推理性能超过英伟达，GPT参与研发
+11: A社 CEO 嘉豪：本可血洗AI圈但忍住，少赚数十亿美元
+12: 亚马逊云科技提出“纵深信任”
+13: DeepSeek V4.1-Flash-1214 发布
+14: Anthropic Harness 删除80%提示词后 Agent 更聪明
+15: Google Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权
+16: OpenAI宣布攻克BSD猜想
+17: Anthropic开源Rust语言Rattle
+18: 三星测试AI购物智能体
+19: OpenAI Skydive 刚发就被逆向！GitHub光速6.3k星（重写/已有）
+20: GPT-6.3 Astra 汽车异响故障诊断：仅凭汽车发出的异响录音判断故障源（外侧等速万向节磨损），制作CarNoise网页版AI诊断工具
+21: 网友用短短几天做通用大模型的汽车故障诊断（Astra 汽车 mechanic test）
+22: 唇语识别工具：Piotr Skalski让Astra观察自己写画画手笔运动，还还原梅根王妃2019视频文字（James Bond）
+23: 2019年拍摄视频突然获得新信息价值（音视频残片间接推断）
+24: 微软/OpenAI 音视频推理进阶：直接处理音频Token，无需外部预处理；视频联合编码分析连续运动
+25: 机器人模型一夜跨越 PI π₁以Qwen打底（重写/已有）
+26: MiniMax 金融AI「终极考卷」40位专家共创（重写/已有）
+27: OpenAI自研芯片推理性能超英伟达，GPT参与研发（重写/已有）
+28: A社CEO嘉豪：本可血洗AI圈但我忍住，少赚数十亿美元（重写/已有）
+29: 亚马逊云科技“纵深信任”提案（重写/已有）
+30: DeepSeek V4.1-Flash-1214 发布（重写/已有）
+31: Anthropic Harness 80%提示词删除后 Agent 更聪明（重写/已有）
+32: Google Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权（重写/已有）
+33: OpenAI攻克BSD猜想（重写/已有）
+34: Anthropic开源Rust语言Rattle（重写/已有）
+35: 三星测试AI购物智能体（重写/已有）
+36: Anthropic Dario Amodei访谈：安全承诺、RSP框架、RSI冷却期14天、密码学破解算法理论攻破、基因组凝视（Claude 发现8-9个未知穹窿蛋白）、AI感知/意识哲学讨论、金毛寻回犬比喻
+37: Livo 仿生Agent产品内测（陈安妮对话量子位，Livo定义为互动叙事仿生Agent的新范式，99%剧本AI生成）
+38: 地平线技术生态大会 2026年12月18日余凯致辞，征程7P/HSD基座模型（雷峰网/leiphone）
+39: 物理AI浪潮——变与不变的思考（余凯主持人讲话）
+40: 优必选 Thinker-RSI构建机器人持续学习与自我进化新范式（量子位）
+41: 腾势Z电车纽北圈速第一（量子位）
+42: 威云创达空间智能与算力协同（量子位）
+43: AIROB消费级四足机器人Brio首次公开亮相（赛力斯旗下）
+44: OmAI联汇 OttoPlex 御行F1 智飞盒子（量子位）
+45: 清华数学系退学转码做3A带着1亿逐梦游戏圈（量子位）
+46: 具身智能跨本体跨任务零样本泛化（邓思邈/擎羽科技）
+47: 国产具身模型推理成本不到7分钱，36B免费开放API（量子位）
+48: 跨本体跨任务零样本泛化（重复）
+49: 24小时AI自主科研系统完全开源（邓思邈/Lean4Human）
+50: DeepSeek开源昇腾推理代码之后轮到用国产大模型反过来优化国产芯片（量子位）
+51: 国产算力生态迎来新变量（无问芯穹）
+52: 迈向物理 AI 时代：威云创达探索空间智能与算力协同（量子位）
+53: 追踪人工智能新趋势，量子位智库2026年度AI十大趋势（量子位）
+54: OpenAI Skydive 被逆向 2026-12-16（重写/已有）
+55: GPT-6.3 Astra 打通原生音视频 24h持续思考（重写/已有）
+56: 机器人模型一夜跨越 PI π₁（重写/已有）
+57: 推理成本低 36B国产具身模型刷新榜单（重写/已有）
+58: 关于量子位（重写/已有）
+59: 扫码关注量子位（重写/已有）
+60: 人工智能在推动生物工程可编程时代（重写/已有）
+
+(Note: File updated with new items appended; prior entries retained. New additions marked with higher numbers.)
