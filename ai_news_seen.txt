@@ -13,3 +13,6 @@ A社 CEO 嘉豪：本可血洗AI圈但忍住，少赚数十亿美元
 DeepSeek V4.1-Flash-1214 发布
 Anthropic Harness 删除80%提示词后 Agent 更聪明
 Google Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权
+OpenAI宣布攻克BSD猜想
+Anthropic开源Rust语言Rattle
+三星测试AI购物智能体
