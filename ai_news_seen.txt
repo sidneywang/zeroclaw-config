@@ -1,7 +1,4 @@
-# ai_news_seen.txt — Core Headlines Sent (semantic title only)
-
-## 已记录核心标题（去除来源、日期、序号后的语义标题）
-
+# AI News Seen Records
 1. GPT-6.3 Astra 打通原生音视频 24h持续思考 成本碾压Fable 5.2
 2. Gemini又上新了 人人可用的新模型刷新 AI 斩杀线
 3. ChatGPT「打电话」功能大升级 剧透OpenAI首款硬件
@@ -17,3 +14,11 @@
 13. MiniMax发布金融AI「终极考卷」，40位专家联手共创。
 14. AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027。
 15. OpenAI Skydive 刚发就被逆向！GitHub光速6.3k星。
+• 云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人
+• Google Agent 新高度：解析分子结构、重写 17 万行代码、攻克 70 年数学难题
+• 中国模型的大规模 RL 终于跑通了
+• JEPA 刷屏 24 小时后：流量引爆还是中国 AI 的 GPT 时刻？
+• 智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环
+• 量化投资之王创立的基金会，给 AI 出了一道「宇宙级」难题！AI 能当科学家吗？
+• 75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩
+• Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明
